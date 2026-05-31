@@ -24,3 +24,7 @@ for i in range(10):
     optimizer.step()
     optimizer.zero_grad()
     print(loss.item())
+    
+    
+    
+print(model[0].weight.item(),model[0].bias.item())
