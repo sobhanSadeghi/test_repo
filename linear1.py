@@ -28,3 +28,5 @@ for i in range(10):
     
     
 print(model[0].weight.item(),model[0].bias.item())
+
+print(model(x))
